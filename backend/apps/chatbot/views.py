@@ -83,10 +83,8 @@ def akili_chat(request):
         # Make API call to DeepSeek
         client_deepseek = get_deepseek_client()
         if not client_deepseek:
-            return Response(
-                {"error": "Chat service is currently unavailable"}, 
-                status=status.HTTP_503_SERVICE_UNAVAILABLE
-            )
+            from apps.self_evaluation.offline_fallback import CHATBOT_FALLBACK
+            return Response({"response": CHATBOT_FALLBACK})
 
         # Try multiple possible model names
         model_names = ["deepseek-chat", "deepseek-v1", "deepseek-v2", "deepseek-llm"]
@@ -104,14 +102,10 @@ def akili_chat(request):
                 last_error = e
                 continue
 
-        # If all model names failed
-        return Response(
-            {"error": f"Failed to get response: {str(last_error)}"},
-            status=status.HTTP_500_INTERNAL_SERVER_ERROR
-        )
+        # If all model names failed, use offline fallback
+        from apps.self_evaluation.offline_fallback import CHATBOT_FALLBACK
+        return Response({"response": CHATBOT_FALLBACK})
 
     except Exception as e:
-        return Response(
-            {"error": f"An error occurred: {str(e)}"},
-            status=status.HTTP_500_INTERNAL_SERVER_ERROR
-        )
+        from apps.self_evaluation.offline_fallback import CHATBOT_FALLBACK
+        return Response({"response": CHATBOT_FALLBACK})

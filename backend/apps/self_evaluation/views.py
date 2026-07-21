@@ -119,15 +119,19 @@ def _run_assessment(request, assessment_type, expected_count, max_score, feature
         redirect_link = f"/followup/{record.id}" if total_score >= 19 else None
         report_type = "self"
 
-    client, model_name, temperature = get_model_client_for_feature(feature_key, FeatureModelAssignment)
-    chat_response = client.chat.completions.create(
-        model=model_name,
-        messages=[{"role": "user", "content": prompt}],
-        temperature=temperature,
-        stream=False,
-    )
+    try:
+        client, model_name, temperature = get_model_client_for_feature(feature_key, FeatureModelAssignment)
+        chat_response = client.chat.completions.create(
+            model=model_name,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=temperature,
+            stream=False,
+        )
+        result = chat_response.choices[0].message.content.strip()
+    except Exception:
+        from .offline_fallback import get_assessment_fallback
+        result = get_assessment_fallback(assessment_type, total_score, severity, age_group, is_child)
 
-    result = chat_response.choices[0].message.content.strip()
     record.ai_response = result
     record.save(update_fields=["ai_response"])
 
