@@ -1,0 +1,312 @@
+[2m12:16:21 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:16:40 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:18:20 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:18:30 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:18:32 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:18:37 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:18:51 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:19:40 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:19:54 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:19:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:19:58 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:19:59 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:20:00 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:20:01 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:20:02 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:20:06 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:04 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:15 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:53 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:54 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:55 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:55 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
+[2m12:21:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Element is missing end tag.[39m
+  Plugin: [35mvite-plugin-vue-inspector[39m
+  File: [36mC:/Users/Hp/Desktop/Mental_health-2-main/frontend/src/features/admin/pages/AdminDashboard.vue[39m
+      at createCompilerError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+      at emitError (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2949:5)
+      at Object.onclosetag (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2308:13)
+      at Tokenizer.stateInClosingTagName (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+      at Object.baseParse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2988:13)
+      at parse (C:\Users\Hp\Desktop\Mental_health-2-main\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+      at result (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:29:21)
+      at new Promise (<anonymous>)
+      at compileSFCTemplate (file:///C:/Users/Hp/Desktop/Mental_health-2-main/frontend/node_modules/vite-plugin-vue-inspector/dist/index.mjs:26:24)
